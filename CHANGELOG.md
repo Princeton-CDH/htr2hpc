@@ -3,6 +3,7 @@
 ## 0.9.1
 
 - Update developer notes with pre-commit, git-flow-next and testing instructions, and remove devbox in favor of `uv`
+- Add a backup of the staging database and media files, with Ansible playbooks to back up and restore staging, so that staging is easy to roll back
 
 ## 0.9
 

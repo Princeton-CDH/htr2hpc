@@ -2,7 +2,7 @@
 
 ## 0.9.1
 
-- Update developer notes with pre-commit, git-flow-next and testing instructions, and remove devbox in favor of `uv`
+- Updated developer notes with pre-commit, git-flow-next and testing instructions; removed `devbox` support in favor of `uv`
 
 ## 0.9
 

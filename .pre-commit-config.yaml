@@ -53,7 +53,7 @@ repos:
         exclude: "docs/"
   # Check uv.lock file is up to date
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.13.13
     hooks:
       - id: uv-lock
   # Validate GitHub Actions workflow files

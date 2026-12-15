@@ -32,6 +32,9 @@ dependencies = [
   "intspan",
   "fabric",
   "django~=4.2",   # must match eScriptorium's Django version
+  # kombu (Celery's Redis broker library): eScriptorium pins redis~=4.4 but not kombu,
+  # and kombu 5.7+ requires redis-py>=6.1. Remove when eScriptorium upgrades redis.
+  "kombu~=5.5.4",
 ]
 
 [project.urls]

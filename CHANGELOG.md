@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.9.2
+
+- Pin `kombu` to 5.5.x to fix Celery workers failing to start; kombu 5.7 requires redis-py 6.1 or later, but eScriptorium pins redis-py 4.4.4
+
 ## 0.9.1
 
 - Updated developer notes with pre-commit, git-flow-next and testing instructions; removed `devbox` support in favor of `uv`

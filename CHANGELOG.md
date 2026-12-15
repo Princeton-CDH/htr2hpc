@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.9.2
+
+- Pin `kombu~=5.5.4` to fix Celery workers failing to start with `VersionMismatch` when kombu 5.7+ is installed alongside eScriptorium's pinned redis-py 4.4.4
+
 ## 0.9.1
 
 - Updated developer notes with pre-commit, git-flow-next and testing instructions; removed `devbox` support in favor of `uv`

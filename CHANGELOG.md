@@ -2,7 +2,7 @@
 
 ## 0.9.2
 
-- Pin `kombu~=5.5.4` to fix Celery workers failing to start with `VersionMismatch` when kombu 5.7+ is installed alongside eScriptorium's pinned redis-py 4.4.4
+- Pin `kombu` to 5.5.x to fix Celery workers failing to start; kombu 5.7 requires a newer redis-py than the one pinned by eScriptorium
 
 ## 0.9.1
 
